@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delete your MASSA account</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c0f29);--ink:light-dark(#2b1440,#fff3e8);--soft:light-dark(#69577a,#c9b6d8);--line:light-dark(#dccfe6,#4a3560);--blue:light-dark(#0f62c9,#7db8ff);--plum:light-dark(#2b1440,#0f0717);--court:light-dark(#ff8f3f,#a9431a)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+header{background:var(--court);padding:36px max(5vw,16px)}main{padding:12px max(5vw,16px) 64px}header>*,main>*{max-width:760px;margin-inline:auto}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.12;margin-block:0 8px}h2{font-size:25px;line-height:1.2;margin-block:38px 8px}p{margin-block:0 12px}header p{margin-block:0}
+a{color:var(--blue)}header a{color:inherit}li{margin-bottom:8px}label{display:block;font-weight:600;margin-block:16px 6px}
+input{font:17px Consolas,ui-monospace,monospace;width:100%;min-height:48px;padding:8px 14px;border:2px solid var(--ink);border-radius:10px;background:transparent;color:inherit}
+button{font:600 17px "Segoe UI",system-ui,sans-serif;min-height:50px;padding:10px 20px;margin:20px 0 0;border:0;border-radius:10px;background:var(--plum);color:#fff;cursor:pointer}@media(prefers-color-scheme:dark){button{background:#fff3e8;color:#2b1440}}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}pre{white-space:pre-wrap;overflow-wrap:anywhere;border:2px solid var(--line);border-radius:10px;padding:14px;font:15px/1.5 Consolas,ui-monospace,monospace}small{color:var(--soft);font-size:15px}
+</style>
+</head>
+<body>
+<header>
+<h1>Delete your MASSA account</h1>
+<p>You do not need to install the game again.</p>
+</header>
+<main>
+<h2>If you still have the game</h2>
+<p>Open Settings, then Privacy, then Delete account. The game shows what will be lost and asks you to confirm. This is the fastest way.</p>
+<h2>If you no longer have the game</h2>
+<p>Send us an e-mail. This form only writes it for you: nothing leaves this page until you press Send in your own mail program.</p>
+<form id="ask"><label for="player">Player ID</label><input id="player" autocomplete="off" spellcheck="false" maxlength="64"><label for="code">Deletion code</label><input id="code" autocomplete="off" spellcheck="false" maxlength="40" placeholder="XXXXX-XXXXX-XXXXX-XXXXX"><button type="submit">Write the e-mail</button></form>
+<p><small>Or write to <a href="mailto:shopwise.maroc@gmail.com">shopwise.maroc@gmail.com</a> yourself:</small></p>
+<pre id="text">Subject: Delete my MASSA account
+
+Please delete my MASSA account and everything that belongs to it.
+Player ID:
+Deletion code:</pre>
+<h2>Why there is a code</h2>
+<p>MASSA accounts have no e-mail address and no password. The deletion code is the proof that an account is yours. The game shows it under Settings, Privacy, next to your player ID.</p>
+<p>A player ID or a nickname alone is not enough, because other people can see them. If you do not have the code, write to us anyway. We will ask about things only you can know, for example what is in your bag or how many coins you had. If nothing proves that the account is yours, we cannot delete it, because it could belong to somebody else.</p>
+<h2>What happens then</h2>
+<p>We answer by e-mail when we know that the account is yours, and again when it is deleted. That takes 30 days at most from the first answer. It cannot be undone.</p>
+<h2>What is deleted</h2>
+<ul>
+<li>Your online player and its player ID</li>
+<li>Your ranked points, results and place in the ranking</li>
+<li>Your coins, clothes, parcels and season pass</li>
+<li>Your friends, friend requests and parties</li>
+<li>Your name in old matches: it becomes &quot;Deleted player&quot;</li>
+</ul>
+<h2>What stays</h2>
+<ul>
+<li>Scores of old matches, without your name or ID</li>
+<li>Records of the match servers with your ID and nickname, until the developer deletes them</li>
+</ul>
+<p>Unity, which runs the online services, says that its own logs can keep a player ID or an IP address for up to 30 days.</p>
+<p><a href="../privacy/">Privacy policy of MASSA</a></p>
+<script>
+document.getElementById('ask').addEventListener('submit',function(e){e.preventDefault();var v=function(i){return document.getElementById(i).value.trim()};var t='Please delete my MASSA account and everything that belongs to it.\r\nPlayer ID: '+v('player')+'\r\nDeletion code: '+v('code');location.href='mailto:shopwise.maroc@gmail.com?subject='+encodeURIComponent('Delete my MASSA account')+'&body='+encodeURIComponent(t)});
+</script>
+</main>
+</body>
+</html>
